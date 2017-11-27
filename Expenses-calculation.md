@@ -12,9 +12,9 @@
 | [Plexiglass Sheet Plate A5](https://www.amazon.de/gp/product/B019I13ZYY)                                                                                     | 7.29      |
 | [WiFi Temperature Sensor](https://www.amazon.de/gp/product/B06XS9K2NR)*                                                                                       | 10.98     |
 | [Picture Frame 27 cm x 10 cm (+€5.95 shipment)](https://www.amazon.de/gp/product/B01HY7YQL0)*                                                                 | 10.62     |
-| **Total**                                                                                                                                                        |    **217.39 **      |
+| **Total**                                                                                                                                                        |    **217.39**      |
 
-* - optional component
+\* - optional component
 
 If consider only absolutely required components price can go down to ~€165.00. Also, buying smaller touch screen (e.g. 7") can lower the price to ~€135 or so
 
