@@ -1,3 +1,5 @@
+## Main expenses
+
 | Title                                                                                                                                                        | Price (€) |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
 | [Raspberry Pi 3b](https://www.amazon.de/gp/product/B01CD5VC92)                                                                                               | 35.00     |
@@ -11,3 +13,11 @@
 | [WiFi Temperature Sensor](https://www.amazon.de/gp/product/B06XS9K2NR)                                                                                       | 10.98     |
 | [Picture Frame 27 cm x 10 cm (+€5.95 shipment)](https://www.amazon.de/gp/product/B01HY7YQL0)                                                                 | 10.62     |
 | **Total**                                                                                                                                                        |    217.39       |
+
+## Additional supplies
+
+| Title                                                                                                                      | Price (€) |
+|----------------------------------------------------------------------------------------------------------------------------|-----------|
+| [eBoot 180 Spacer Sleeve M2.5 Male Female Hex Brass Screws Nuts Assorted Kit](https://www.amazon.de/gp/product/B06XXV8RTR) | 11.99     |
+| [Elegoo Female-Female Jumpers x40 20](https://www.amazon.de/gp/product/B01EV70C78)                                        | 6.99      |
+| **Total**                                                                                                                      | 18.98     |
